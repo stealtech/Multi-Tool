@@ -1,0 +1,11 @@
+# Example Discord Tracker Configuration
+# Copy to config.yml and populate with a valid user token and user IDs.
+# NEVER commit real discord-account-token.
+
+discord-account-token: ""
+
+tracked-discord-users:
+  sample_user:
+    user-id: "000000000000000000"
+    messages: true
+    nickname: "SampleUser"

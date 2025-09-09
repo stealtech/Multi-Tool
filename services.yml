@@ -1,0 +1,11 @@
+# services:
+#   CryptoTracker:
+#     dir: CryptoTracker          # optional if same as key
+#     script: index.js            # entry script relative to dir
+#     restart: true               # override global --restart
+#     delayMs: 500                # wait before starting (after dependencies)
+#     dependsOn: []               # names of other services
+#     env:
+#       CT_POLL_MS: "30000"
+#
+services: {}

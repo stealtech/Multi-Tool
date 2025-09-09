@@ -1,0 +1,27 @@
+# Example Crypto Tracker Configuration
+# Copy to config.yml and fill in real addresses & webhook URLs.
+# DO NOT commit secrets / real webhook URLs.
+
+tracked-bitcoin-addresses:
+  sample_btc:
+    address: "bc1qexampleaddress000000000000000000000000"
+    discord-webhook: ""
+    nickname: "SampleBTC"
+
+tracked-ethereum-addresses:
+  sample_eth:
+    address: "0x0000000000000000000000000000000000000000"
+    discord-webhook: ""
+    nickname: "SampleETH"
+
+tracked-solana-addresses:
+  sample_sol:
+    address: "So11111111111111111111111111111111111111112"
+    discord-webhook: ""
+    nickname: "SampleSOL"
+
+tracked-litecoin-addresses:
+  sample_ltc:
+    address: "LM2ExampleAddress111111111111111111"
+    discord-webhook: ""
+    nickname: "SampleLTC"

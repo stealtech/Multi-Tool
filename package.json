@@ -1,0 +1,19 @@
+{
+  "name": "multi-service-orchestrator",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Run all subdirectory index.js services concurrently with logging, restart, and graceful shutdown.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node start-all.js",
+    "start:restart": "node start-all.js --restart",
+    "start:watch": "node start-all.js --watch",
+    "start:dry": "node start-all.js --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
